@@ -1,0 +1,1 @@
+Click [here](https://docs.google.com/document/d/169M0tpB3SGsg2qQ_RKdvYAv2OApIIUQIpml60LpqAXQ/edit?usp=sharing) to read the document containing detailed project description, implementation techniques and general structure of the project. (Currently only available in Italian)
