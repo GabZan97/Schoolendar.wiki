@@ -1,1 +1,1 @@
-Welcome to the Schoolendar wiki!
+Click "Project Description" for Info
